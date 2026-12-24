@@ -47,6 +47,7 @@ Frameworks and tools for modeling biological systems and interactions.
 
 Tools for studying molecular structures and simulating biological systems.
 
+- [FastaToPDB](https://fastatopdb.com/) — Free web server for protein structure prediction and comparison with experimental structures.
 - [GROMACS](http://www.gromacs.org/) — Molecular dynamics simulation package.
 - [NAMD](https://www.ks.uiuc.edu/Research/namd/) — High-performance molecular dynamics simulator.
 - [PyMOL](https://pymol.org/) — Visualization system for molecular structures.
